@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>여행 감각 뉴스</title>
+    <style>
+      :root {
+        --ink: #1f1f1f;
+        --muted: #5c5c5c;
+        --line: #e0dfda;
+        --shadow: rgba(20, 20, 20, 0.16);
+        --paper: #fffdf7;
+        --tile-1: linear-gradient(135deg, #ffe9b8, #ffd4a3);
+        --tile-2: linear-gradient(135deg, #c8d3ff, #9bb1ff);
+        --tile-3: linear-gradient(135deg, #c7f0ff, #8ad0f5);
+        --tile-4: linear-gradient(135deg, #e6e0d6, #b8b1a4);
+        --accent: #ff7b51;
+        --stroke: rgba(255, 255, 255, 0.7);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo",
+          "Malgun Gothic", sans-serif;
+        background: #f7f4ee;
+        color: var(--ink);
+      }
+
+      header {
+        padding: 24px 6vw 12px;
+      }
+
+      .masthead {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 12px 18px;
+      }
+
+      .brand {
+        font-weight: 800;
+        font-size: clamp(22px, 3vw, 32px);
+        letter-spacing: 0.06em;
+      }
+
+      .issue {
+        color: var(--muted);
+        font-size: 13px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+      }
+
+      main {
+        padding: 0 6vw 40px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .tile {
+        position: relative;
+        min-height: 210px;
+        border-radius: 18px;
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        box-shadow: 0 10px 22px var(--shadow);
+        overflow: hidden;
+      }
+
+      .tile h2 {
+        margin: 0 0 10px;
+        font-size: clamp(18px, 2.4vw, 24px);
+        line-height: 1.2;
+      }
+
+      .tile p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: var(--paper);
+        border: 1px solid var(--stroke);
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .tile .art {
+        position: absolute;
+        inset: auto 12px 12px auto;
+        width: 120px;
+        height: 120px;
+        background: rgba(255, 255, 255, 0.45);
+        border-radius: 24px;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        transform: rotate(-6deg);
+      }
+
+      .tile .art::after {
+        content: "";
+        position: absolute;
+        inset: 14px;
+        border-radius: 18px;
+        border: 2px dashed rgba(0, 0, 0, 0.08);
+      }
+
+      .tile-1 {
+        background: var(--tile-1);
+      }
+
+      .tile-2 {
+        background: var(--tile-2);
+      }
+
+      .tile-3 {
+        background: var(--tile-3);
+      }
+
+      .tile-4 {
+        background: var(--tile-4);
+        color: #26241f;
+      }
+
+      .tile-4 .chip {
+        background: rgba(255, 255, 255, 0.82);
+      }
+
+      .list {
+        margin: 10px 0 0;
+        padding: 0 0 0 18px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      .list li {
+        margin-bottom: 8px;
+      }
+
+      footer {
+        padding: 16px 6vw 30px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      @media (max-width: 1100px) {
+        .grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+
+        .tile {
+          min-height: 190px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="masthead">
+        <div class="brand">여행 감각 가득한 뉴스</div>
+        <div class="issue">ISSUE 03</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="grid">
+        <article class="tile tile-1">
+          <div>
+            <span class="chip">여행감각 특집</span>
+            <h2>여름감각 가득한 여행지 3</h2>
+            <p>
+              일상에 감도를 더하는 장소들. 가볍게 다녀오기 좋은 여름 감각
+              스폿을 모았습니다.
+            </p>
+          </div>
+          <div class="art" aria-hidden="true"></div>
+        </article>
+
+        <article class="tile tile-2">
+          <div>
+            <span class="chip">반려동물</span>
+            <h2>반려동물에게 위험한 음식은?</h2>
+            <p>
+              초콜릿, 포도, 양파 등 주의해야 할 식재료를 정리했습니다.
+            </p>
+          </div>
+          <div class="art" aria-hidden="true"></div>
+        </article>
+
+        <article class="tile tile-3">
+          <div>
+            <span class="chip">여행 준비</span>
+            <h2>해외 여행 준비물 체크리스트</h2>
+            <p>항공권부터 전원 어댑터까지, 빠짐없이 챙겨요.</p>
+          </div>
+          <ul class="list">
+            <li>여권 &amp; 비자 확인</li>
+            <li>환전 및 카드 준비</li>
+            <li>상비약과 보험</li>
+          </ul>
+        </article>
+
+        <article class="tile tile-4">
+          <div>
+            <span class="chip">뷰티 데스크</span>
+            <h2>피부 고민별 화장품 고르는 꿀팁</h2>
+            <p>
+              수분, 진정, 탄력까지. 피부 상태에 따라 체크해야 할 포인트를
+              정리했습니다.
+            </p>
+          </div>
+          <div class="art" aria-hidden="true"></div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      Hello Gazette Demo · Static page served from Spring Boot.
+    </footer>
+  </body>
+</html>
