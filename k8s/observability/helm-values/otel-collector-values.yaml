@@ -1,0 +1,4 @@
+config:
+  exporters:
+    otlp:
+      endpoint: CHANGE_ME
