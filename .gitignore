@@ -1,62 +1,26 @@
-HELP.md
-.gradle
-build/
-!gradle/wrapper/gradle-wrapper.jar
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
-
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-out/
-!**/src/main/**/out/
-!**/src/test/**/out/
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-
-### VS Code ###
-.vscode/
-
-### Secrets / Env (DO NOT COMMIT) ###
 .env
-.env.*
+.env.local
+.env.*.local
 !.env.example
 
-### Windows Zone.Identifier (WSL로 복사 시 생기는 보안 태그) ###
-*:Zone.Identifier
-
-### macOS / Windows junk ###
 .DS_Store
 Thumbs.db
+*:Zone.Identifier
 
-### Node / React / TypeScript (hello-frontend) ###
+.idea/
+.vscode/
+out/
+
+.gradle/
+build/
+dist/
 node_modules/
 **/node_modules/
-dist/
-**/dist/
 .cache/
 **/.cache/
 .vite/
 **/.vite/
+
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
